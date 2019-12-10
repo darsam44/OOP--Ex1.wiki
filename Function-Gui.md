@@ -10,5 +10,5 @@ In this function we used json simple .
 
 # Notice:
 *we used jshon simple in the function gui 
-* initFromFile will get a function according the function condition, every line in the file should be a complex function
+* initFromFile will get a function according the function condition, every line in the file should be a  function (complex function , monom or polynom)
 * all the function will throws an exception if they will encounter an function that isn't answer the conditions
