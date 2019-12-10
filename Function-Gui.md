@@ -9,6 +9,6 @@ The function drawFunction will draw a function with the gui stdDraw. To draw a f
 In this function we used json simple .
 
 # Notice:
-*we used jshon simple in the function gui 
+* we used jshon simple in the function gui 
 * initFromFile will get a function according the function condition, every line in the file should be a  function (complex function , monom or polynom)
 * all the function will throws an exception if they will encounter an function that isn't answer the conditions
