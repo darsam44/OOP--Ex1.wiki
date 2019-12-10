@@ -15,6 +15,7 @@ In this function we used json simple .
 
 # Example:
 For the file that contains:
+
 0) java.awt.Color[r=150,g=209,b=4] f(x)= plus(-1.0x^4+2.4x^2+3.1 , 0.1x^5-1.2999999999999998x+5.0)
 1) java.awt.Color[r=214,g=66,b=126] f(x)= plus(div(1.0x+1.0 , mul(mul(1.0x+3.0 , 1.0x-2.0) , 1.0x-4.0)) , 2.0)
 2) java.awt.Color[r=81,g=201,b=156] f(x)= div(plus(-1.0x^4+2.4x^2+3.1 , 0.1x^5-1.2999999999999998x+5.0) , -1.0x^4+2.4x^2+3.1)
