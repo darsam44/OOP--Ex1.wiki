@@ -8,6 +8,12 @@ The function drawFunction will draw a function with the gui stdDraw. To draw a f
 ### drawFunction
 In this function we used json simple .
 
+###initFromFile
+The function will start reading the function only with "f(x)=" or with nothing before the function. The file should save in the project explorer file. 
+
+###saveToFile
+The function will save the function that we ask for in a txt file . The txt file name will determined by the name that we gave the function. The txt file will save in the project file source. 
+
 # Notice:
 * we used jshon simple in the function gui 
 * initFromFile will get a function according the function condition, every line in the file should be a  function (complex function , monom or polynom)
