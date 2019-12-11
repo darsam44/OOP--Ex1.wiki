@@ -3,15 +3,16 @@ This class include the according function:
 initFromFile, saveToFile, drawFunctions(json_file), drawFunction(int width, int height, Range rx, Range ry, int resolution). 
 
 ### drawFunctions(json_file):
+In this function we used json simple . 
+
+###  drawFunction
 The function drawFunction will draw a function with the gui stdDraw. To draw a function we will used a for loop that take every x that determined by function step and posting it in f(x) .
 
-### drawFunction
-In this function we used json simple .
 
-###initFromFile
+### initFromFile
 The function will start reading the function only with "f(x)=" or with nothing before the function. The file should save in the project explorer file. 
 
-###saveToFile
+### saveToFile
 The function will save the function that we ask for in a txt file . The txt file name will determined by the name that we gave the function. The txt file will save in the project file source. 
 
 # Notice:
