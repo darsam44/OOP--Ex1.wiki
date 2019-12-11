@@ -43,7 +43,7 @@ We will get the draw :
 ![WhatsApp Image 2019-12-10 at 17 53 45](https://user-images.githubusercontent.com/57361588/70557043-b9829100-1b8a-11ea-9cca-5e6386490bb4.jpeg)
 
 
-We will get the print : 
+We will get the print :  
 0 )  java.awt.Color[r=150,g=209,b=4] f(x)= plus(-1.0x^4+2.4x^2+3.1 , 0.1x^5-1.2999999999999998x+5.0)
 
 1 )  java.awt.Color[r=214,g=66,b=126] f(x)= plus(div(1.0x+1.0 , mul(mul(1.0x+3.0 , 1.0x-2.0) , 1.0x-4.0)) , 2.0)
