@@ -6,3 +6,4 @@ if we will insert the input “3x^2+6+7^2” we will get run time exception , ca
 
 # Notice: 
 * we will get an input like "+3x^4-9"
+* the input "x^2+-x" will get an exception 
